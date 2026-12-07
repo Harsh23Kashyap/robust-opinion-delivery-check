@@ -1,0 +1,99 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, Python 3.13.14, numpy 2.3.3, scipy 1.16.2); no new environment built; bytecode off (-B, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX on an empty directory); no data cache in the worker; fresh run directory",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python -B ./rerun/clean_rerun.py",
+  "cd . && python3 -B rerun/compare_rerun.py"
+ ],
+ "run_directory": "results/rerun-clean",
+ "sealed_run_directory": "results/extension",
+ "seal_ok_at_start": true,
+ "input_sha256": "69a2dab71fa5e3a0715487599fc16ca17ddc847379325a6c765bbad6e3e36938",
+ "input_sha256_matches_protocol": true,
+ "worker_exit_codes": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pyc_files_written_under_prefix": 0,
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "compared": [
+  "cells[].case",
+  "cells[].support",
+  "cells[].robust",
+  "cells[].robust_closed_form",
+  "cells[].robust_n",
+  "cells[].nominal",
+  "cells[].initial",
+  "cells[].realized",
+  "cells[].gap",
+  "cells[].perturbed",
+  "decision (recomputed by validate/validate_extension.py)"
+ ],
+ "excluded_fields": [
+  "seconds (per draw)",
+  "receipt seconds",
+  "progress timestamps"
+ ],
+ "tolerances": {
+  "case": "exact",
+  "support": "exact",
+  "robust": 1e-12,
+  "robust_closed_form": 1e-12,
+  "robust_n": 1e-12,
+  "nominal": 1e-12,
+  "initial": 1e-12,
+  "realized": 1e-09,
+  "gap": 1e-09,
+  "perturbed": 1e-09,
+  "decision": "exact"
+ },
+ "max_abs_differences": {
+  "robust": 0.0,
+  "robust_closed_form": 0.0,
+  "robust_n": 0.0,
+  "nominal": 0.0,
+  "initial": 0.0,
+  "realized": 0.0,
+  "gap": 0.0,
+  "perturbed": 0.0
+ },
+ "informational_differences_no_protocol_rule": {
+  "realized_l1_error": 0.0,
+  "realized_residual": 0.0,
+  "perturbed_residual": 0.0,
+  "step2.lsmr_istop cells differing": 0,
+  "step2.lsmr_iterations cells differing": 0,
+  "n": 0.0,
+  "edges": 0.0,
+  "pi_iterations": 0.0,
+  "pi_residual_l1": 0.0,
+  "initial_residual": 0.0,
+  "step2_tol": 0.0,
+  "perturbation": 0.0,
+  "mechanism.grid_index draws differing": 0,
+  "mechanism.l1_error_at_tight_tol": 0.0
+ },
+ "recomputed": {
+  "sealed": {
+   "primary_endpoint": 7.81309454134238e-07,
+   "decision": "equivalence"
+  },
+  "rerun": {
+   "primary_endpoint": 7.81309454134238e-07,
+   "decision": "equivalence"
+  }
+ },
+ "matched": true,
+ "differences": []
+}

@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/robust-opinion-maximization-case-seed43-budget1.json"
+exit 0
+PASS case record: seed 43, budget index 1, gap 7.813e-07, within margin True, data 1e408db3bf8c
+

@@ -1,0 +1,17 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T07:40:57+0530",
+ "files": {
+  "PROTOCOL.md": "ff7459c0a77529649a52876bb35d77f5f1cf9f269881023b51b7bb93138622b8",
+  "environment/pyproject.toml": "5972556481128cf51d6a8c48a30defcc0e710baaa1a75f35ae5f9154fb220984",
+  "environment/uv.lock": "5f53733ffb9499d970accc44afa8c7348a669c34739f8d3a24f8672984c8436f",
+  "scripts/analyze.py": "4f736353314225dd8f915a631880e3db7c3eb815ed83f9894682e1012636e74b",
+  "scripts/power_check.py": "b6d44ac8a75e4b475e5b9c7467e9ea94b9b3bc8815219b53e2aa0da50e68fb3b",
+  "scripts/run_dev.py": "83412e8fbfcf9f76fa82312d2fcaf9775e105149c0d057635f5346b92509c19a",
+  "scripts/run_extension.py": "f82861bff824773533778516d0cbc6bd9263a6b0c3d458d60fde782fb4f07881",
+  "scripts/runner.py": "b3f982d550c4e10c1b882372d5257de742ef662aa3f43002815246012c69c6c8",
+  "scripts/seed_worker.py": "2747793b93d88ca9cbf0667f75c27596126f5c59aa1bf10ec31c8754c5994479",
+  "src/rom.py": "0b47090df1f1b7e383ac40c79769b828fc5e5999e7b3c4161994a87b2e000f11",
+  "tests/test_rom.py": "54aaf6f6fc72bee7da8f82a7583d9f539bfffdb168f9533323e86b7bbb16aa39"
+ }
+}

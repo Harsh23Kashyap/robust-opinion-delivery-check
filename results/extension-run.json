@@ -1,0 +1,41 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_extension.py",
+ "analysis_command": "cd . && environment/.venv/bin/python scripts/analyze.py extension",
+ "started": "2026-12-02T07:43:18+0530",
+ "run_directory_created": "2026-12-02T07:43:58+0530",
+ "queue_wait_seconds": 40,
+ "finished": "2026-12-02T07:47:10+0530",
+ "exit_code": 0,
+ "analysis_exit_code": 0,
+ "seal_check": "11 of 11 sealed files matched results/freeze.json before launch",
+ "outputs": [
+  "results/extension/seed-42.json",
+  "results/extension/seed-43.json",
+  "results/extension/seed-44.json",
+  "results/extension/seed-45.json",
+  "results/extension/seed-46.json",
+  "results/extension/seed-47.json",
+  "results/extension/progress.jsonl",
+  "results/extension-summary.json",
+  "results/extension-launch.log",
+  "results/extension-analyze.log"
+ ],
+ "receipts": 6,
+ "receipt_paths": [
+  "results/extension/receipts/seed-42.json.gz",
+  "results/extension/receipts/seed-43.json.gz",
+  "results/extension/receipts/seed-44.json.gz",
+  "results/extension/receipts/seed-45.json.gz",
+  "results/extension/receipts/seed-46.json.gz",
+  "results/extension/receipts/seed-47.json.gz"
+ ],
+ "primary": {
+  "cells": 48,
+  "draws": 6,
+  "max_cell_gap": 7.81309454134238e-07,
+  "target": "below 0.005",
+  "discordant_cells": 0,
+  "decision": "equivalence"
+ }
+}

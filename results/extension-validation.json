@@ -1,0 +1,495 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/seed-42.json": "70864f7d6b607e7bee83b73c8601022ae488db8c84e27785a5cb0a8223a0c1b0",
+  "results/extension/seed-43.json": "4375bf5356fbb1439971f7b4fe7d5fb13cdfeebcf70c45602140e4a2449e0fc9",
+  "results/extension/seed-44.json": "872e9200efb096744ca43e02f9a99019ab790464494923322937e255f8ae50ac",
+  "results/extension/seed-45.json": "779605a49fa28b8d0de9913e593e4c4b4960a5a3fd3fbb27ea33bf460b711bc2",
+  "results/extension/seed-46.json": "f253730fc4ed24a6ea618bb5fa5434d5d12d8d6bbb3e95eca15dbce13e41fb80",
+  "results/extension/seed-47.json": "72c2b886d0976c9f4dcc9cc44a9ebb8da1c7f33421722a30d85b1eacb7c603a8",
+  "results/extension-summary.json": "acf244d2f8313ebb8078c0efadce569be289d40674f92421599e5e74219b7646",
+  "results/extension-run.json": "282a4204f1de6af80f67277a182b2edca5a4c6e9b1c9afa0bded85259805d435",
+  "results/extension/progress.jsonl": "ce0833c797dc9ef04e89266bc40820717852043684e51d66413f74bf4298a197",
+  "PROTOCOL.md": "ff7459c0a77529649a52876bb35d77f5f1cf9f269881023b51b7bb93138622b8",
+  "results/extension/receipts/seed-42.json.gz": "1c3d4aeddab06d42c374e51c0a503d6cdeb0d5af55c2b0fd5fd3a778db9d5856",
+  "results/extension/receipts/seed-43.json.gz": "1d20f26d9200bd9895a2ae52d5cb8ed04b1c6e61579edd604986a8995bd07f3f",
+  "results/extension/receipts/seed-44.json.gz": "5214bb5cd2895fa0893dd732489947c29d2a1228a49f6760e6326d7eb9f3f590",
+  "results/extension/receipts/seed-45.json.gz": "56e1374c3f4650dd585e3c3451b2691550e68a7567e61de84bfbff0b2de1472a",
+  "results/extension/receipts/seed-46.json.gz": "bd0f304018db1da8bf443d56330a7c09c65ecc83617e1438b7fed503a950e827",
+  "results/extension/receipts/seed-47.json.gz": "830f08ae31878e131fdcd4dfeb60d03a890be2ac8aef2d36681244257254614c"
+ },
+ "passed": true,
+ "protocol_constants": {
+  "cohort": [
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "dev": [
+   0,
+   1,
+   2
+  ],
+  "n": 32223,
+  "edges": 443506,
+  "grid": [
+   0.0,
+   0.5,
+   1.0,
+   6.0426,
+   36.5126,
+   220.6295,
+   1333.1677,
+   8055.75
+  ],
+  "margin": 0.005,
+  "ok_stops": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "input_sha256": "69a2dab71fa5e3a0715487599fc16ca17ddc847379325a6c765bbad6e3e36938"
+ },
+ "checks": [
+  {
+   "name": "cohort membership is seeds 42 to 47",
+   "ok": true,
+   "detail": "seeds [42, 43, 44, 45, 46, 47]",
+   "kind": "semantic"
+  },
+  {
+   "name": "no development seed in the cohort",
+   "ok": true,
+   "detail": "dev seeds [0, 1, 2]",
+   "kind": "semantic"
+  },
+  {
+   "name": "seed field matches file name",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "graph identity n and edges",
+   "ok": true,
+   "detail": "expected 32223 nodes, 443506 edges",
+   "kind": "semantic"
+  },
+  {
+   "name": "run settings (step2 tol 1e-6, perturbation 0.01, mechanism tol 1e-10)",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "8 cells per draw, in grid order, gamma on the protocol grid",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "gamma grid identical across draws",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "gap equals robust minus realized",
+   "ok": true,
+   "detail": "largest difference 0",
+   "kind": "semantic"
+  },
+  {
+   "name": "robust agrees with robust_closed_form within 1e-9",
+   "ok": true,
+   "detail": "largest difference 4.44e-16",
+   "kind": "semantic"
+  },
+  {
+   "name": "gamma 0 identity: robust equals robust_n",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "worst case never above the no-noise value (robust <= robust_n)",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "robust, nominal and initial non-increasing in gamma",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "worst-case values in [0, 1]",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "primary endpoint below the 0.005 target",
+   "ok": true,
+   "detail": "7.81309e-07",
+   "kind": "semantic"
+  },
+  {
+   "name": "primary endpoint equals summary and run record",
+   "ok": true,
+   "detail": "recomputed 7.81309454134238e-07",
+   "kind": "semantic"
+  },
+  {
+   "name": "min cell gap equals summary",
+   "ok": true,
+   "detail": "-2.885603644919854e-09",
+   "kind": "semantic"
+  },
+  {
+   "name": "per-draw maxima equal summary",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "per-draw maxima equal the worker stdout kept in each receipt",
+   "ok": true,
+   "detail": "",
+   "kind": "record"
+  },
+  {
+   "name": "mean of per-draw maxima equals summary",
+   "ok": true,
+   "detail": "mean 3.472e-07",
+   "kind": "semantic"
+  },
+  {
+   "name": "95% t half-width equals summary",
+   "ok": true,
+   "detail": "recomputed 2.6238033047825844e-07 with t = 2.570581835636314; relative difference 0",
+   "kind": "semantic"
+  },
+  {
+   "name": "decision equals summary and run record",
+   "ok": true,
+   "detail": "equivalence",
+   "kind": "semantic"
+  },
+  {
+   "name": "discordant count equals run record",
+   "ok": true,
+   "detail": "0 of 48",
+   "kind": "semantic"
+  },
+  {
+   "name": "cell and draw counts equal run record",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "ordering violations equal summary",
+   "ok": true,
+   "detail": "0 of 48",
+   "kind": "semantic"
+  },
+  {
+   "name": "LSMR stop codes outside the allowed set equal summary",
+   "ok": true,
+   "detail": "0 of 48",
+   "kind": "semantic"
+  },
+  {
+   "name": "mechanism check ran at each draw's largest L1 error",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "mechanism ratios and tenfold count equal summary",
+   "ok": true,
+   "detail": "6 of 6; attribution LSMR tolerance",
+   "kind": "semantic"
+  },
+  {
+   "name": "largest L1 error equals summary",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "largest equilibrium residual equals summary",
+   "ok": true,
+   "detail": "5e-05 at {'seed': 43, 'gamma': 0.0}",
+   "kind": "semantic"
+  },
+  {
+   "name": "per-point means, sds, losses, supports and cases equal summary",
+   "ok": true,
+   "detail": "largest relative difference 2.51e-16",
+   "kind": "semantic"
+  },
+  {
+   "name": "baseline levels within the stated tolerance",
+   "ok": true,
+   "detail": "15 levels",
+   "kind": "semantic"
+  },
+  {
+   "name": "summary lists the same seeds and grid",
+   "ok": true,
+   "detail": "",
+   "kind": "semantic"
+  },
+  {
+   "name": "one clean receipt per draw, naming its seed and output",
+   "ok": true,
+   "detail": "",
+   "kind": "record"
+  },
+  {
+   "name": "progress log: every draw exited 0, in seed order",
+   "ok": true,
+   "detail": "",
+   "kind": "record"
+  },
+  {
+   "name": "seed-file sha256 equal the hashes the summary recorded",
+   "ok": true,
+   "detail": "6 files",
+   "kind": "hash"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap cells 2 and 5 of seed 44",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "8 cells per draw, in grid order, gamma on the protocol grid",
+    "gamma grid identical across draws",
+    "robust, nominal and initial non-increasing in gamma",
+    "per-point means, sds, losses, supports and cases equal summary"
+   ]
+  },
+  {
+   "name": "reorder: swap the cell lists of seeds 43 and 46",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "per-draw maxima equal summary",
+    "per-draw maxima equal the worker stdout kept in each receipt",
+    "mechanism check ran at each draw's largest L1 error",
+    "per-point means, sds, losses, supports and cases equal summary"
+   ]
+  },
+  {
+   "name": "score change: robust +0.01 at seed 45, grid point 3",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "gap equals robust minus realized",
+    "robust agrees with robust_closed_form within 1e-9",
+    "worst case never above the no-noise value (robust <= robust_n)",
+    "primary endpoint below the 0.005 target",
+    "primary endpoint equals summary and run record",
+    "per-draw maxima equal summary",
+    "per-draw maxima equal the worker stdout kept in each receipt",
+    "mean of per-draw maxima equals summary",
+    "95% t half-width equals summary",
+    "decision equals summary and run record",
+    "discordant count equals run record",
+    "per-point means, sds, losses, supports and cases equal summary"
+   ]
+  },
+  {
+   "name": "score change: gap set to 0.006 at seed 42, grid point 6",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "gap equals robust minus realized",
+    "per-point means, sds, losses, supports and cases equal summary"
+   ]
+  },
+  {
+   "name": "score change kept consistent: realized -0.01 and gap recomputed at seed 47, grid point 4",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "primary endpoint below the 0.005 target",
+    "primary endpoint equals summary and run record",
+    "per-draw maxima equal summary",
+    "per-draw maxima equal the worker stdout kept in each receipt",
+    "mean of per-draw maxima equals summary",
+    "95% t half-width equals summary",
+    "decision equals summary and run record",
+    "discordant count equals run record",
+    "per-point means, sds, losses, supports and cases equal summary"
+   ]
+  },
+  {
+   "name": "score change kept consistent: realized +1e-7 and gap recomputed at seed 43, grid point 5",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "per-point means, sds, losses, supports and cases equal summary"
+   ]
+  },
+  {
+   "name": "membership change: drop seed 47",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "cohort membership is seeds 42 to 47",
+    "per-draw maxima equal summary",
+    "mean of per-draw maxima equals summary",
+    "95% t half-width equals summary",
+    "cell and draw counts equal run record",
+    "mechanism ratios and tenfold count equal summary",
+    "per-point means, sds, losses, supports and cases equal summary",
+    "summary lists the same seeds and grid",
+    "one clean receipt per draw, naming its seed and output",
+    "progress log: every draw exited 0, in seed order"
+   ]
+  },
+  {
+   "name": "membership change: replace seed 45 with development seed 1",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "cohort membership is seeds 42 to 47",
+    "no development seed in the cohort",
+    "primary endpoint equals summary and run record",
+    "per-draw maxima equal summary",
+    "per-draw maxima equal the worker stdout kept in each receipt",
+    "mean of per-draw maxima equals summary",
+    "95% t half-width equals summary",
+    "mechanism ratios and tenfold count equal summary",
+    "largest L1 error equals summary",
+    "per-point means, sds, losses, supports and cases equal summary",
+    "summary lists the same seeds and grid",
+    "one clean receipt per draw, naming its seed and output",
+    "progress log: every draw exited 0, in seed order"
+   ]
+  },
+  {
+   "name": "membership change: add development seed 0",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "cohort membership is seeds 42 to 47",
+    "no development seed in the cohort",
+    "per-draw maxima equal summary",
+    "per-draw maxima equal the worker stdout kept in each receipt",
+    "mean of per-draw maxima equals summary",
+    "95% t half-width equals summary",
+    "cell and draw counts equal run record",
+    "mechanism ratios and tenfold count equal summary",
+    "largest L1 error equals summary",
+    "per-point means, sds, losses, supports and cases equal summary",
+    "summary lists the same seeds and grid",
+    "one clean receipt per draw, naming its seed and output",
+    "progress log: every draw exited 0, in seed order"
+   ]
+  },
+  {
+   "name": "label flip: decision equivalence to loss in the summary",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "decision equals summary and run record"
+   ]
+  },
+  {
+   "name": "label flip: case label of seed 46, grid point 2",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "per-point means, sds, losses, supports and cases equal summary"
+   ]
+  },
+  {
+   "name": "label flip: LSMR stop code 1 to 7 at seed 44, grid point 1",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "LSMR stop codes outside the allowed set equal summary"
+   ]
+  },
+  {
+   "name": "label flip: seed field 42 to 48",
+   "rejected": true,
+   "rejected_without_hash_check": true,
+   "failed_checks": [
+    "seed field matches file name"
+   ]
+  }
+ ],
+ "recomputed": {
+  "cells": 48,
+  "draws": 6,
+  "primary_endpoint": 7.81309454134238e-07,
+  "min_cell_gap": -2.885603644919854e-09,
+  "per_draw_max_gap": [
+   2.518897074255122e-07,
+   7.81309454134238e-07,
+   1.0352616786057922e-07,
+   1.9946061791120684e-07,
+   2.4634378803511936e-07,
+   5.0095349446444e-07
+  ],
+  "mean_per_draw_max_gap": 3.472472049718493e-07,
+  "sd_per_draw_max_gap": 2.500204114511153e-07,
+  "ci95_half_width": 2.6238033047825844e-07,
+  "decision": "equivalence",
+  "discordant_cells": 0,
+  "negative_gaps": 8,
+  "negative_gap_locations": [
+   {
+    "gamma": 0.0,
+    "support": 1
+   },
+   {
+    "gamma": 8055.75,
+    "support": 1
+   }
+  ],
+  "ordering_violations": 0,
+  "lsmr_stop_outside_allowed": 0,
+  "lsmr_iterations_range": [
+   272,
+   2542
+  ],
+  "mechanism_ratios": [
+   0.00016332492065475305,
+   3.7497477905313925e-05,
+   0.00013606502908460066,
+   0.00012000654931836234,
+   8.725208392216013e-05,
+   0.00023578984698495776
+  ],
+  "mechanism_tenfold_drops": 6,
+  "mechanism_attribution": "LSMR tolerance",
+  "max_realized_l1_error": 4.441377346832648e-06,
+  "max_implementation_noise_loss": 0.0009205602976533056,
+  "max_implementation_noise_loss_gamma": 1333.1677029325144,
+  "max_realized_residual": 5.003981587076004e-05,
+  "max_realized_residual_at": {
+   "seed": 43,
+   "gamma": 0.0
+  },
+  "robust_beats_best_baseline_at_last_gamma": 6,
+  "robust_minus_best_baseline_at_last_gamma_range": [
+   0.03689076171057559,
+   0.3357695561417894
+  ]
+ },
+ "not_checked": "The FJ systems are not re-solved: the seed files store scalars, not the 32,223-entry vectors (PROTOCOL.md, Validation scope)."
+}

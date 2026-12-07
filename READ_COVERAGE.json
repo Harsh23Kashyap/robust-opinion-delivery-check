@@ -1,0 +1,121 @@
+{
+  "paper": {
+    "title": "Robust Opinion Maximization",
+    "version": "arXiv 2610.41418v1",
+    "url": "https://arxiv.org/abs/2610.41418",
+    "pdf_sha256": "2f29f0e1544b447d248c1d007ab6f11aed2f7e7aed68d7953ba45402021edd89"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 Definitions (3.1 Opinion-Formation Model, 3.2 Modeling Uncertainty, 3.3 The ROMSA Problem)",
+    "4 Solving the ROMSA Problem (Step 1: Lemmas 1 to 3, Algorithms 1 and 2; Step 2: Theorem 1; proofs are in the appendix and were not read)",
+    "5 The Budgeted ROMSA Problem",
+    "6 Experiments: datasets and hardware, parameters and solvers, correlated noise",
+    "6.1 RQ1: How robust is our solution to worst-case noise?",
+    "6.2 RQ2: How well does our proposed solution scale? (text and Table 2)",
+    "6.3 RQ3: How does our robust solution distribute influence?",
+    "7 Conclusion"
+  ],
+  "sections_skimmed": [
+    "References",
+    "Appendices A to H: headings and figure and table labels only"
+  ],
+  "pages_total": 16,
+  "pages_read": 9,
+  "pages_skimmed": 7,
+  "pages_read_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "pages_skimmed_list": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "pages_note": "Page 9 holds the end of the conclusion and the references; only the conclusion text was read closely. Nothing is claimed from pages 10 to 16.",
+  "figures_total": 6,
+  "figures_inspected": [
+    "Figure 1 (a) to (d) and its legend, rendered to PNG from the source plot PDFs (Plots/rq1_*_epinions.pdf)",
+    "Figure 2 (a) to (c), viewed on a render of PDF page 8",
+    "Figure 3 (a) to (d), viewed on a render of PDF page 8"
+  ],
+  "figures_not_inspected": [
+    "Figures 4 to 6 (appendix, extended results on the other datasets)"
+  ],
+  "tables_read": [
+    "Table 1 (dataset sizes)",
+    "Table 2 (runtimes)"
+  ],
+  "code": {
+    "repo": "https://github.com/SubmissionCode99/Robust-Opinion-Maximization",
+    "commit": "696bef75e5dce52d29afc2db9750908647b24e32",
+    "license": "none (no LICENSE file); private reference only",
+    "files_read": [
+      {
+        "path": "README.md",
+        "lines": 26,
+        "ranges": "all"
+      },
+      {
+        "path": "requirements.txt",
+        "lines": 7,
+        "ranges": "all"
+      },
+      {
+        "path": "src/rq1.py",
+        "lines": 91,
+        "ranges": "lines 40 to 73, 104 to 137, 157 to 170 and 176 to 184 in full; calls and parameters grepped over all 333 lines"
+      },
+      {
+        "path": "src/core.py",
+        "lines": 249,
+        "ranges": "lines 1 to 75, 136 to 160 and 352 to 500 in full; 114 to 135 and def and solver lines grepped over all 500 lines"
+      },
+      {
+        "path": "src/graph_loader.py",
+        "lines": 87,
+        "ranges": "all"
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "src/rq2.py",
+      "reason": "RQ2 is a wall-clock timing study and is not reproduced"
+    },
+    {
+      "path": "src/rq3.py",
+      "reason": "RQ3 is not the reproduced result"
+    },
+    {
+      "path": "src/appendix.py",
+      "reason": "appendix experiments are not reproduced"
+    },
+    {
+      "path": "src/core.py lines 76 to 113 and 161 to 351",
+      "reason": "uncorrelated ellipsoidal closed form, SOCP variants and Step 2 stubbornness: not called by the RQ1 sweep except for RQ2 timing; to read in the design stage if Step 2 realization is tested"
+    }
+  ],
+  "open_questions": [
+    "The RQ1 script builds the echo-chamber covariance with corr = 0.6, while the paper text says intra-community correlation 0.4 (the function default is 0.4). Which value produced Figure 1 (b) and (d)?",
+    "The paper text says Nominal's worst-case public opinion becomes rho_i* times s_i* for gamma above rho_i*, but Lemma 2 Case 1 gives s_l times (1 - rho_l). Is the text a typo?",
+    "RQ1 scores the Step 1 target influence q* directly. How far is the influence produced by the Step 2 stubbornness vector (LSMR with atol 1e-6) from q*?",
+    "Without Gurobi the code falls back to Clarabel for the LP and SOCP. Do the budgeted panels (c) and (d) change beyond plot-reading precision?",
+    "rq1.py imports from src.ROMSA.core, which is not in the repository (src/core.py is). The import path needs fixing before a run.",
+    "The paper body does not state how W is weighted; the code row-normalizes the 0/1 adjacency of the largest strongly connected component. The appendix (not read) may say more."
+  ]
+}

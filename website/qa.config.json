@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["robust-opinion-maximization.case"],
+  "steps": [
+    {"name": "choose seed 45", "actions": [{"click": "[data-seed='45']"}], "expect": [{"text": ["#case-title", "Seed 45"]}, {"count": ["#compare tbody tr", 6]}]},
+    {"name": "choose the largest budget", "actions": [{"select": ["#budget", "7"]}], "expect": [{"text": ["#case-title", "8,055\\.75"]}]},
+    {"name": "open the saved case", "actions": [{"click": "#open-case"}], "expect": [{"text": ["#case-title", "Seed 43"]}, {"text": ["#case-gap", "7\\.8e-7"]}]},
+    {"name": "open the inspector notes", "actions": [{"click": "#about-inspector summary"}], "expect": [{"visible": "#about-inspector p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "[Pp]aused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

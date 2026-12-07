@@ -1,0 +1,13 @@
+[project]
+name = "rom-realization-check"
+version = "0.1.0"
+description = "Fresh implementation of the polyhedral RQ1 path of Robust Opinion Maximization (arXiv 2610.41418) and a Step 2 realization check"
+requires-python = "==3.13.*"
+dependencies = [
+    "numpy==2.3.3",
+    "scipy==1.16.2",
+    "pytest==8.4.2",
+]
+
+[tool.uv]
+package = false
